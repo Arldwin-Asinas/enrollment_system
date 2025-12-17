@@ -11,7 +11,7 @@ rate_per_subject = 1500
 print("\nCourses: ")
 for i, course in enumerate(courses, 1):
 	print(f"{i}. {course}")
-course_choice = int(input("Select course (Number): "))
+course_choice = int(input("Select course (number): "))
 selected_course = courses[course_choice - 1]
 
 print("\nSubjects: ")
